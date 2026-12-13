@@ -1,0 +1,86 @@
+AGENT CONTROL — PROPRIETARY TRIAL LICENSE
+Copyright (c) 2026 Hemant-beginner. All rights reserved.
+
+PREAMBLE
+This license governs (a) the compiled Agent Control application (the
+"Software"), including the installer and portable executable, and
+(b) the source code where access is granted through a private repository
+invited to you. The Software is pre-release trial software distributed
+during a limited evaluation period ("the Trial"). By installing, copying,
+or using the Software you accept these terms. If you do not accept them,
+do not install or use the Software.
+
+1. GRANT
+   Subject to the terms below, Hemant-beginner grants you a personal,
+   limited, non-exclusive, non-transferable, revocable, royalty-free
+   licence to install and run the Software on devices you control, solely
+   to evaluate and test it during the Trial.
+
+2. SOURCE CODE
+   Where source code is made available through a private repository, that
+   access is provided for evaluation and feedback only, on a
+   source-available basis. No copyright or other intellectual-property
+   rights in the source code are transferred to you. Collaboration access
+   may be revoked at any time.
+
+3. RESTRICTIONS
+   Unless you have prior written permission, you will not:
+     a. redistribute, share, publish, sell, sublicense, rent, lease, or
+        otherwise make the Software or any part of it available to anyone
+        other than the testers you have been designated to work with;
+     b. modify the Software, create derivative works from it, translate or
+        rebrand it, or remove or alter any copyright, trademark, or
+        licence notice;
+     c. reverse-engineer, decompile, or disassemble the compiled Software,
+        except and only to the extent that applicable law permits it
+        despite this limitation;
+     d. use the Software for any commercial, production, or revenue-generating
+        purpose, or in any unlawful, unsafe, or harmful manner;
+     e. circumvent or disable any licence, security, or permission control
+        in the Software, or present the Software as your own work.
+
+4. OWNERSHIP
+   The Software is licensed, not sold. It is protected by copyright and
+   trade-secret law. Hemant-beginner retains all rights, title, and
+   interest in and to the Software, including all future versions,
+   updates, and derivatives.
+
+5. FEEDBACK
+   You may voluntarily provide feedback (bug reports, test notes). If you
+   do, you grant Hemant-beginner a perpetual, irrevocable, worldwide,
+   royalty-free licence to use that feedback for any purpose, without
+   obligation to you.
+
+6. TRIAL TERM AND TERMINATION
+   This licence is effective until the end of the Trial, or until
+   terminated earlier. It terminates automatically if you breach any
+   term. On termination you must stop using the Software and destroy all
+   copies in your possession, except that copies already installed on a
+   tester device may be retained only if required to uninstall cleanly
+   after the Trial ends. Sections 4, 7, and 8 survive termination.
+
+7. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NON-INFRINGEMENT. IT IS PRE-RELEASE SOFTWARE: IT MAY BE UNSTABLE,
+   MAY LOSE OR CORRUPT DATA, AND IS NOT SUITABLE FOR PRODUCTION OR
+   SAFETY-CRITICAL USE. YOU USE IT AT YOUR OWN RISK AND ARE RESPONSIBLE
+   FOR BACKING UP YOUR DATA.
+
+8. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, HEMANT-BEGINNER WILL NOT BE
+   LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR
+   PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS, OR GOODWILL, ARISING
+   FROM OR RELATING TO THIS LICENCE OR THE SOFTWARE, EVEN IF ADVISED OF
+   THE POSSIBILITY OF SUCH DAMAGE. HEMANT-BEGINNER'S TOTAL LIABILITY FOR
+   ALL CLAIMS WILL NOT EXCEED THE AMOUNT YOU PAID FOR THE SOFTWARE
+   (THE SOFTWARE IS PROVIDED FREE OF CHARGE DURING THE TRIAL, SO THIS
+   AMOUNT IS ZERO).
+
+9. ATTRIBUTION
+   During the Trial, testers agree to credit the Software as
+   "Agent Control © 2026 Hemant-beginner" when describing it in any
+   write-up, demonstration, or feedback shared outside the tester group.
+
+END OF LICENSE
